@@ -1,0 +1,6 @@
+{
+  "geo": "fantasy_armor:geckolib/models/spark_of_dawn_armor.geo.json",
+  "texture": "fantasy_armor:textures/armor/spark_of_dawn_armor.png",
+  "dye_texture": "fantasy_armor:textures/armor/spark_of_dawn_armor_overlay.png",
+  "hidden_bones": ["armorCapeEpicFight"]
+}

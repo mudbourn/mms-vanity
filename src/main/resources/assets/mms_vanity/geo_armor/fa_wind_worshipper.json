@@ -1,0 +1,5 @@
+{
+  "geo": "fantasy_armor:geckolib/models/wind_worshipper_armor.geo.json",
+  "texture": "fantasy_armor:textures/armor/wind_worshipper_armor.png",
+  "dye_texture": "fantasy_armor:textures/armor/wind_worshipper_armor_overlay.png"
+}

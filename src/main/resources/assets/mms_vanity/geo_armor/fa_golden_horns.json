@@ -1,0 +1,5 @@
+{
+  "geo": "fantasy_armor:geckolib/models/golden_horns_armor.geo.json",
+  "texture": "fantasy_armor:textures/armor/golden_horns_armor.png",
+  "dye_texture": "fantasy_armor:textures/armor/golden_horns_armor_overlay.png"
+}

@@ -10,7 +10,8 @@ import java.util.Map;
  * The asset sources whose textures are repacked into the "lowlands-vanity" resource
  * pack, and the terms each is used under.
  *
- * A source belongs here only when this project redistributes its textures. Sets that
+ * A source belongs here when this project redistributes its textures, or draws its look
+ * from the installed mod's assets by id and credits the author (Fantasy Armor). Sets that
  * reuse an installed mod's own equipment asset at runtime (Aerial Hell, Frostiful,
  * Scorchful and the rest) are not repacked and are not listed: the player already has
  * those mods and nothing of theirs is redistributed.
@@ -111,6 +112,18 @@ public final class VanitySources {
             true,
             true,
             "assets/armoroftheages/LICENSE"
+        ));
+
+        // Referenced from the installed mod, nothing repacked; see ATTRIBUTION.md.
+        put(new Source(
+            "fantasy_armor",
+            "Fantasy Armor",
+            "Kenddie & mon1tor",
+            "CurseForge: curseforge.com/minecraft/mc-mods/fantasy-armor",
+            "ARR",
+            false,
+            false,
+            null
         ));
     }
 

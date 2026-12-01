@@ -1,0 +1,5 @@
+{
+  "geo": "fantasy_armor:geckolib/models/old_knight_armor.geo.json",
+  "texture": "fantasy_armor:textures/armor/old_knight_armor.png",
+  "dye_texture": "fantasy_armor:textures/armor/old_knight_armor_overlay.png"
+}

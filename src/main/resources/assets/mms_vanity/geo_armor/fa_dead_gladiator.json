@@ -1,0 +1,6 @@
+{
+  "geo": "fantasy_armor:geckolib/models/dead_gladiator_armor.geo.json",
+  "texture": "fantasy_armor:textures/armor/dead_gladiator_armor.png",
+  "dye_texture": "fantasy_armor:textures/armor/dead_gladiator_armor_overlay.png",
+  "hidden_bones": ["armorCapeEpicFight"]
+}

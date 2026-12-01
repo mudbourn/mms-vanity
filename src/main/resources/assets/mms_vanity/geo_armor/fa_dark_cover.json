@@ -1,0 +1,6 @@
+{
+  "geo": "fantasy_armor:geckolib/models/dark_cover_armor.geo.json",
+  "texture": "fantasy_armor:textures/armor/dark_cover_armor.png",
+  "dye_texture": "fantasy_armor:textures/armor/dark_cover_armor_overlay.png",
+  "hidden_bones": ["armorCapeEpicFight"]
+}

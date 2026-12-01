@@ -1,0 +1,6 @@
+{
+  "geo": "fantasy_armor:geckolib/models/sunset_wings_armor.geo.json",
+  "texture": "fantasy_armor:textures/armor/sunset_wings_armor.png",
+  "dye_texture": "fantasy_armor:textures/armor/sunset_wings_armor_overlay.png",
+  "hidden_bones": ["armorCapeEpicFight"]
+}

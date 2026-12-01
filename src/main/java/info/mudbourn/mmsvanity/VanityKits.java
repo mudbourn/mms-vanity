@@ -153,7 +153,7 @@ public final class VanityKits {
         // Armor of the Ages resource-pack skins.
         ArmorOfTheAgesVanity.register();
 
-        // Fantasy Armor, as the embargoed mod's own items.
+        // Fantasy Armor skins over the installed mod's assets.
         FantasyArmorVanity.register();
 
         // ── Curated cross-mod kits ───────────────────────────────────────────
@@ -300,7 +300,7 @@ public final class VanityKits {
     }
 
     /** Repoints a base item's worn layers, inventory sprite and name at pack-supplied assets. */
-    private static void applySkin(ItemStack stack, Piece piece) {
+    static void applySkin(ItemStack stack, Piece piece) {
         if (piece.assetId() != null) {
             Identifier assetId = Identifier.parse(piece.assetId());
             ResourceKey<EquipmentAsset> asset = ResourceKey.create(EquipmentAssets.ROOT_ID, assetId);

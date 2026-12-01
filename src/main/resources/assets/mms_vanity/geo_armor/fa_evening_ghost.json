@@ -1,0 +1,5 @@
+{
+  "geo": "fantasy_armor:geckolib/models/evening_ghost_armor.geo.json",
+  "texture": "fantasy_armor:textures/armor/evening_ghost_armor.png",
+  "dye_texture": "fantasy_armor:textures/armor/evening_ghost_armor_overlay.png"
+}

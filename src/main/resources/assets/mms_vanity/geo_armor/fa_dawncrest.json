@@ -1,0 +1,6 @@
+{
+  "geo": "fantasy_armor:geckolib/models/dawncrest_armor.geo.json",
+  "texture": "fantasy_armor:textures/armor/dawncrest_armor.png",
+  "dye_texture": "fantasy_armor:textures/armor/dawncrest_armor_overlay.png",
+  "hidden_bones": ["armorCapeEpicFight"]
+}

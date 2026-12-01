@@ -80,6 +80,18 @@ are generated from that mod's Java model code. A notice travels with the copies 
 `VanitySources` row supplies the in-game credit. Patreon-tier skins (silver,
 amethyst, crystal) are not ported.
 
+## Fantasy Armor (Kenddie and mon1tor)
+
+The Fantasy Armor sets look like **"Fantasy Armor"** by **Kenddie and mon1tor**
+(<https://www.curseforge.com/minecraft/mc-mods/fantasy-armor>), which is All Rights
+Reserved and whose licence forbids shipping its jar or code. Nothing of it is
+repacked: the mod stays installed and this project only writes its own small
+`geo_armor/` definitions that name the mod's geo, texture and item model ids. The
+sets draw only where the installed mod's assets are present, the assets are not
+redistributable and not monetizable, and the `VanitySources` row supplies the
+in-game credit. The mod's real items are converted into these skins as they load.
+Its procedural cape physics is not carried over.
+
 ## Adding a future port
 
 When a future set repacks another author's assets:

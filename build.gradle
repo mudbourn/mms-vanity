@@ -20,8 +20,6 @@ dependencies {
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
     // Shared render infra, wired as a composite build (see settings.gradle).
     implementation "info.mudbourn:mms-render-common:${project.render_common_version}"
-    // GeckoLib API for the first-person armor gate; not bundled, the pack installs it.
-    compileOnly files("libs/geckolib-fabric-26.3-5.5.7.jar")
 }
 
 tasks.withType(JavaCompile).configureEach {

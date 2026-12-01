@@ -1,0 +1,6 @@
+{
+  "geo": "fantasy_armor:geckolib/models/ronin_armor.geo.json",
+  "texture": "fantasy_armor:textures/armor/ronin_armor.png",
+  "dye_texture": "fantasy_armor:textures/armor/ronin_armor_overlay.png",
+  "hidden_bones": ["armorCapeEpicFight"]
+}

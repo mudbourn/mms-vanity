@@ -1,0 +1,5 @@
+{
+  "geo": "fantasy_armor:geckolib/models/forgotten_trace_armor.geo.json",
+  "texture": "fantasy_armor:textures/armor/forgotten_trace_armor.png",
+  "dye_texture": "fantasy_armor:textures/armor/forgotten_trace_armor_overlay.png"
+}

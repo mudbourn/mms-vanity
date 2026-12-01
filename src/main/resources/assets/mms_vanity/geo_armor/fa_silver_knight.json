@@ -1,0 +1,6 @@
+{
+  "geo": "fantasy_armor:geckolib/models/silver_knight_armor.geo.json",
+  "texture": "fantasy_armor:textures/armor/silver_knight_armor.png",
+  "dye_texture": "fantasy_armor:textures/armor/silver_knight_armor_overlay.png",
+  "hidden_bones": ["armorCapeEpicFight"]
+}

@@ -1,10 +1,9 @@
 {
-  "required": false,
+  "required": true,
   "package": "info.mudbourn.mmsvanity.mixin.fantasyarmor",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "FantasyArmorSetEffectsMixin",
-    "FantasyArmorStackSettingsMixin"
+    "ItemStackCodecMixin"
   ],
   "injectors": {
     "defaultRequire": 1

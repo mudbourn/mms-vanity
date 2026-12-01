@@ -1,0 +1,6 @@
+{
+  "geo": "fantasy_armor:geckolib/models/dragonslayer_armor.geo.json",
+  "texture": "fantasy_armor:textures/armor/dragonslayer_armor.png",
+  "dye_texture": "fantasy_armor:textures/armor/dragonslayer_armor_overlay.png",
+  "hidden_bones": ["armorCapeEpicFight"]
+}
