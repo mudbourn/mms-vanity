@@ -145,6 +145,8 @@ public final class LowlandsArmorPose extends Model<Pair<HumanoidRenderState, Hum
     /** Snapshot storage, aligned with {@link #PARTS}. Reused; never reallocated. */
     private final float[][] captured = new float[PARTS.length][FIELDS];
     private final boolean[] present = new boolean[PARTS.length];
+    // Whether the wearer shows each part: a first-person pass of a Better Combat or Spell Engine animation hides all but the arms.
+    private final boolean[] shown = new boolean[PARTS.length];
 
     /** The wearer's root transform, valid only while {@link #hasRoot}. */
     private final float[] capturedRoot = new float[FIELDS];
@@ -227,6 +229,8 @@ public final class LowlandsArmorPose extends Model<Pair<HumanoidRenderState, Hum
             if (part != null) {
                 read(part, this.captured[i]);
             }
+            ModelPart worn = this.wearer == null ? null : CemLayerPoseRelay.findChild(this.wearer.root(), PARTS[i]);
+            this.shown[i] = worn == null || worn.visible;
         }
 
         // The limb poses above come from the relayed vanilla armour model, but the
@@ -245,6 +249,9 @@ public final class LowlandsArmorPose extends Model<Pair<HumanoidRenderState, Hum
 
         for (int i = 0; i < PARTS.length; i++) {
             ModelPart part = this.delegateParts[i];
+            if (part != null) {
+                part.visible = this.shown[i];
+            }
             if (this.present[i] && part != null) {
                 write(part, this.captured[i]);
             }

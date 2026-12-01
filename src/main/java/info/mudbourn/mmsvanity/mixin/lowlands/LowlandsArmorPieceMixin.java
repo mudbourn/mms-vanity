@@ -5,12 +5,14 @@ import com.mojang.datafixers.util.Pair;
 import info.mudbourn.mmsvanity.client.lowlands.LowlandsArmorModel;
 import info.mudbourn.mmsvanity.client.lowlands.LowlandsArmorPose;
 import info.mudbourn.mmsvanity.client.lowlands.LowlandsArmorSets;
+import net.minecraft.client.Minecraft;
 import net.minecraft.client.model.EntityModel;
 import net.minecraft.client.renderer.entity.layers.RenderLayer;
 import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.client.renderer.entity.layers.EquipmentLayerRenderer;
 import net.minecraft.client.renderer.entity.layers.HumanoidArmorLayer;
+import net.minecraft.client.renderer.entity.state.AvatarRenderState;
 import net.minecraft.client.renderer.entity.state.HumanoidRenderState;
 import net.minecraft.client.resources.model.EquipmentClientInfo;
 import net.minecraft.core.component.DataComponents;
@@ -101,6 +103,12 @@ public abstract class LowlandsArmorPieceMixin {
             return;
         }
 
+        // From the wearer's own first-person camera the helmet would sit over the view, as the head it covers is never drawn there.
+        if (slot == EquipmentSlot.HEAD && mms$ownFirstPerson(state)) {
+            ci.cancel();
+            return;
+        }
+
         // Read the pose HERE, not at draw time. The cemrelay mixin has already posed
         // the vanilla armour model at submit HEAD, so it is correct at this instant —
         // but it and the wearer's model are single shared instances that every other
@@ -128,5 +136,14 @@ public abstract class LowlandsArmorPieceMixin {
             Pair.of(state, state), stack, poseStack, collector, light, state.outlineColor);
 
         ci.cancel();
+    }
+
+    @Unique
+    private static boolean mms$ownFirstPerson(HumanoidRenderState state) {
+        Minecraft client = Minecraft.getInstance();
+        return client.player != null
+            && client.options.getCameraType().isFirstPerson()
+            && state instanceof AvatarRenderState avatar
+            && avatar.id == client.player.getId();
     }
 }
